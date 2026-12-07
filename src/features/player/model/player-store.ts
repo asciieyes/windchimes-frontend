@@ -23,7 +23,7 @@ export enum LoopMode {
  * using HTTP Live Streaming
  * ([**HLS**](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Audio_and_video_delivery/Live_streaming_web_audio_and_video))
  */
-const PLATFORMS_TO_PLAY_AS_HLS = [Platform.Youtube.toString(), Platform.Soundcloud.toString()]
+const PLATFORMS_TO_PLAY_AS_HLS = [Platform.Soundcloud.toString()]
 
 export const usePlayerStore = defineStore('player', () => {
     const tracksQueueStore = useTracksQueueStore()
