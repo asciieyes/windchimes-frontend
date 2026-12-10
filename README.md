@@ -6,7 +6,7 @@ UI for a multi-platform music player that lets you listen to the music from diff
 
 it fixes the problem of constant platform switching just to listen to some youtube exclusive podcast, for example
 
-[try the web app](https://windchimes.anoie.net) | [install the Android app](https://github.com/asciieyes/windchimes-frontend/releases/download/v0.2.0/windchimes-android-v0.2.0.apk)
+[try the web app](https://windchimes.anoie.net) | [install the Android app](https://github.com/asciieyes/windchimes-frontend/releases/download/v1.0.0/windchimes-v1.0.0.apk)
 
 https://github.com/user-attachments/assets/2e7b06ad-f6fa-4508-b300-c0539c76344c
 
